@@ -17,7 +17,7 @@ def save(canvas):
     return str(path)
 
 def main():
-    cap = cv2.VideoCapture(1)
+    cap = cv2.VideoCapture(int(__import__("os").environ.get("CAMERA_INDEX", "0")))
     if not cap.isOpened():
         cap.release()
         raise RuntimeError('Cannot open camera. Check camera permissions.')
