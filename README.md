@@ -41,3 +41,38 @@ Gesture detection assumes an upright hand and may be less reliable in poor light
 
 ## License
 MIT. See LICENSE. Third-party libraries retain their own licenses.
+
+## Live Web Application
+
+Try Air Drawing directly in your browser:
+
+https://t5ycz5bcxg-png.github.io/air_drawing/
+
+No installation is required.
+
+### How to Use
+
+1. Open the website.
+2. Click Start Camera and allow camera access.
+3. Raise your index finger to draw.
+4. Raise your index and middle fingers to select tools.
+5. Use the color, eraser, clear, and save functions.
+6. Click Stop Camera when finished.
+
+### Web Technologies
+
+- HTML
+- CSS
+- JavaScript
+- MediaPipe Hands
+- GitHub Pages
+
+The browser version was tested successfully on Safari
+on an Apple M4 Mac.
+
+The web version was developed with assistance from
+OpenAI ChatGPT. The student deployed the website
+using GitHub Pages and tested its functionality.
+
+The original Python version is also available
+in this repository.
